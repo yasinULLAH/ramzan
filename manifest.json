@@ -1,52 +1,81 @@
 {
-  "name": "\u0645\u062a\u0642\u06cc \u0628\u0646\u0646\u06d2 \u06a9\u0627 \u0631\u0645\u0636\u0627\u0646 \u06a9\u0648\u0631\u0633 | Ramadan Tracker",
-  "short_name": "\u0645\u062a\u0642\u06cc \u0628\u0646\u0646\u06d2 \u06a9\u0627 \u0631\u0645\u0636\u0627\u0646 \u06a9\u0648\u0631\u0633 | Ramadan Tracker",
+  "id": "./",
+  "name": "متقی بننے کا رمضان کورس | Ramadan Tracker",
+  "short_name": "متقی بننے کا رمضان کورس | Ramadan Tracker",
   "description": "A description of the web application.",
-  "start_url": "Copy (2) of index.html",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
   "background_color": "#ffffff",
   "theme_color": "#007bff",
-  "orientation": "portrait-primary",
+  "lang": "en",
+  "dir": "auto",
+  "prefer_related_applications": false,
   "icons": [
     {
       "src": "icon-72.png",
       "sizes": "72x72",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "icon-96.png",
       "sizes": "96x96",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "icon-128.png",
       "sizes": "128x128",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "icon-144.png",
       "sizes": "144x144",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "icon-152.png",
       "sizes": "152x152",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "icon-384.png",
       "sizes": "384x384",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

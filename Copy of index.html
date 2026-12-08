@@ -139,7 +139,9 @@
             margin-top: 43px;
         }
     </style>
-<link href="manifest.json" rel="manifest"/><link href="favicon.ico" rel="icon" type="image/x-icon"/></head>
+<link href="manifest.json" rel="manifest"/><link href="favicon.ico" rel="icon" type="image/x-icon"/><link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta name="theme-color" content="#007bff">
+</head>
 <body class="p-2 md:p-6 pb-32">
 <!-- Controls Toolbar -->
 <div class="fixed bottom-4 left-4 right-4 md:left-auto md:right-4 z-50 flex gap-2 no-print justify-center md:justify-end">
@@ -630,5 +632,6 @@
             app.init();
         });
     </script>
+<script src="./pwa-register.js" defer></script>
 </body>
 </html>
